@@ -1,0 +1,7 @@
+target/
+*.log
+*.class
+credentials.json
+application.yml
+config.properties
+tokens/

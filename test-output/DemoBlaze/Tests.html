@@ -1,0 +1,140 @@
+<html>
+<head>
+<title>TestNG:  Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>12/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Jul 04 10:32:48 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>48 seconds (48199 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.testCases.TC002_LoginTest.verify_account()'><b>verify_account</b><br>Test class: com.testCases.TC002_LoginTest<br>Parameters: {password=12345, username=pavithraaa}</td>
+<td></td>
+<td>2</td>
+<td>com.testCases.TC002_LoginTest@797b0699</td></tr>
+<tr>
+<td title='com.apiTestCases.LoginAPITest.testLoginMock()'><b>testLoginMock</b><br>Test class: com.apiTestCases.LoginAPITest</td>
+<td></td>
+<td>1</td>
+<td>com.apiTestCases.LoginAPITest@6b58b9e9</td></tr>
+<tr>
+<td title='com.testCases.TC004_CartTest.place_order_from_cart()'><b>place_order_from_cart</b><br>Test class: com.testCases.TC004_CartTest<br>Parameters: {country=India, month=11, city=bng, year=25, name=tgsbng, creditCard=123456789}</td>
+<td></td>
+<td>5</td>
+<td>com.testCases.TC004_CartTest@4a3631f8</td></tr>
+<tr>
+<td title='com.testCases.TC003_ContactTest.verify_Contact()'><b>verify_Contact</b><br>Test class: com.testCases.TC003_ContactTest</td>
+<td></td>
+<td>14</td>
+<td>com.testCases.TC003_ContactTest@5a37d3ed</td></tr>
+<tr>
+<td title='com.apiTestCases.CartAPITest.testAddToCartMock()'><b>testAddToCartMock</b><br>Test class: com.apiTestCases.CartAPITest</td>
+<td></td>
+<td>0</td>
+<td>com.apiTestCases.CartAPITest@52e7a6b2</td></tr>
+<tr>
+<td title='com.apiTestCases.OrderAPITest.testPlaceOrderMock()'><b>testPlaceOrderMock</b><br>Test class: com.apiTestCases.OrderAPITest</td>
+<td></td>
+<td>0</td>
+<td>com.apiTestCases.OrderAPITest@29a5f4e7</td></tr>
+<tr>
+<td title='com.apiTestCases.CartAPITest.testViewCartMock()'><b>testViewCartMock</b><br>Test class: com.apiTestCases.CartAPITest</td>
+<td></td>
+<td>0</td>
+<td>com.apiTestCases.CartAPITest@52e7a6b2</td></tr>
+<tr>
+<td title='com.apiTestCases.CartAPITest.testDeleteCartMock()'><b>testDeleteCartMock</b><br>Test class: com.apiTestCases.CartAPITest</td>
+<td></td>
+<td>0</td>
+<td>com.apiTestCases.CartAPITest@52e7a6b2</td></tr>
+<tr>
+<td title='com.testCases.TC005_AddToCartTest.add_to_cart()'><b>add_to_cart</b><br>Test class: com.testCases.TC005_AddToCartTest</td>
+<td></td>
+<td>1</td>
+<td>com.testCases.TC005_AddToCartTest@26df6e3a</td></tr>
+<tr>
+<td title='com.apiTestCases.ProductAPITest.testProductsMock()'><b>testProductsMock</b><br>Test class: com.apiTestCases.ProductAPITest</td>
+<td></td>
+<td>0</td>
+<td>com.apiTestCases.ProductAPITest@f14a7d4</td></tr>
+<tr>
+<td title='com.testCases.TC002_LoginTest.verify_account()'><b>verify_account</b><br>Test class: com.testCases.TC002_LoginTest<br>Parameters: {password=12345, username=tgsbng}</td>
+<td></td>
+<td>2</td>
+<td>com.testCases.TC002_LoginTest@797b0699</td></tr>
+<tr>
+<td title='com.testCases.TC001_AccountRegistrationTest.verify_account_registration()'><b>verify_account_registration</b><br>Test class: com.testCases.TC001_AccountRegistrationTest</td>
+<td></td>
+<td>0</td>
+<td>com.testCases.TC001_AccountRegistrationTest@1f81aa00</td></tr>
+</table><p>
+</body>
+</html>

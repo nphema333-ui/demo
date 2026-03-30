@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="DemoBlaze">
+   
+    <test name="Tests">
+        <classes>
+            <class name="com.testCases.TC001_AccountRegistrationTest"/>
+            <class name="com.testCases.TC002_LoginTest"/>
+            <class name="com.testCases.TC003_ContactTest"/>
+            <class name="com.testCases.TC005_AddToCartTest"/>
+            <class name="com.testCases.TC004_CartTest"/>
+            
+            <class name="com.apiTestCases.LoginAPITest"/>
+            <class name="com.apiTestCases.ProductAPITest"/>
+            <class name="com.apiTestCases.CartAPITest"/>
+            <class name="com.apiTestCases.OrderAPITest"/>
+        </classes>
+    </test>
+    
+   
+    <listeners>
+        <listener class-name="com.screenshots.ScreenshotListener"/>
+    </listeners>
+</suite>

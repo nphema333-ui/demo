@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-04T10:32:48 IST" name="DemoBlaze" finished-at="2025-07-04T10:33:36 IST" duration-ms="48199">
+    <groups>
+    </groups>
+    <test started-at="2025-07-04T10:32:48 IST" name="Tests" finished-at="2025-07-04T10:33:36 IST" duration-ms="48199">
+      <class name="com.testCases.TC004_CartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testCases.TC004_CartTest@4a3631f8]" started-at="2025-07-04T10:33:25 IST" name="setup" finished-at="2025-07-04T10:33:27 IST" duration-ms="2381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="place_order_from_cart(java.util.HashMap)[pri:0, instance:com.testCases.TC004_CartTest@4a3631f8]" started-at="2025-07-04T10:33:27 IST" name="place_order_from_cart" data-provider="getCartData" finished-at="2025-07-04T10:33:33 IST" duration-ms="5628" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=India, month=11, city=bng, year=25, name=tgsbng, creditCard=123456789}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- place_order_from_cart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testCases.TC004_CartTest@4a3631f8]" started-at="2025-07-04T10:33:33 IST" name="tearDown" finished-at="2025-07-04T10:33:33 IST" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.testCases.TC004_CartTest -->
+      <class name="com.apiTestCases.LoginAPITest">
+        <test-method is-config="true" signature="startWireMockServer()[pri:0, instance:com.apiTestCases.LoginAPITest@6b58b9e9]" started-at="2025-07-04T10:33:33 IST" name="startWireMockServer" finished-at="2025-07-04T10:33:33 IST" duration-ms="393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startWireMockServer -->
+        <test-method is-config="true" signature="setupLoginStub()[pri:0, instance:com.apiTestCases.LoginAPITest@6b58b9e9]" started-at="2025-07-04T10:33:33 IST" name="setupLoginStub" finished-at="2025-07-04T10:33:34 IST" duration-ms="289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupLoginStub -->
+        <test-method signature="testLoginMock()[pri:0, instance:com.apiTestCases.LoginAPITest@6b58b9e9]" started-at="2025-07-04T10:33:34 IST" name="testLoginMock" finished-at="2025-07-04T10:33:35 IST" duration-ms="1806" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginMock -->
+        <test-method is-config="true" signature="stopWireMockServer()[pri:0, instance:com.apiTestCases.LoginAPITest@6b58b9e9]" started-at="2025-07-04T10:33:35 IST" name="stopWireMockServer" finished-at="2025-07-04T10:33:35 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopWireMockServer -->
+      </class> <!-- com.apiTestCases.LoginAPITest -->
+      <class name="com.testCases.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testCases.TC001_AccountRegistrationTest@1f81aa00]" started-at="2025-07-04T10:32:48 IST" name="setup" finished-at="2025-07-04T10:32:53 IST" duration-ms="5035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_registration()[pri:0, instance:com.testCases.TC001_AccountRegistrationTest@1f81aa00]" started-at="2025-07-04T10:32:53 IST" name="verify_account_registration" finished-at="2025-07-04T10:32:53 IST" duration-ms="538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testCases.TC001_AccountRegistrationTest@1f81aa00]" started-at="2025-07-04T10:32:53 IST" name="tearDown" finished-at="2025-07-04T10:32:53 IST" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.testCases.TC001_AccountRegistrationTest -->
+      <class name="com.apiTestCases.OrderAPITest">
+        <test-method is-config="true" signature="startWireMockServer()[pri:0, instance:com.apiTestCases.OrderAPITest@29a5f4e7]" started-at="2025-07-04T10:33:36 IST" name="startWireMockServer" finished-at="2025-07-04T10:33:36 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startWireMockServer -->
+        <test-method is-config="true" signature="setupOrderStub()[pri:0, instance:com.apiTestCases.OrderAPITest@29a5f4e7]" started-at="2025-07-04T10:33:36 IST" name="setupOrderStub" finished-at="2025-07-04T10:33:36 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupOrderStub -->
+        <test-method signature="testPlaceOrderMock()[pri:0, instance:com.apiTestCases.OrderAPITest@29a5f4e7]" started-at="2025-07-04T10:33:36 IST" name="testPlaceOrderMock" finished-at="2025-07-04T10:33:36 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPlaceOrderMock -->
+        <test-method is-config="true" signature="stopWireMockServer()[pri:0, instance:com.apiTestCases.OrderAPITest@29a5f4e7]" started-at="2025-07-04T10:33:36 IST" name="stopWireMockServer" finished-at="2025-07-04T10:33:36 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopWireMockServer -->
+      </class> <!-- com.apiTestCases.OrderAPITest -->
+      <class name="com.apiTestCases.ProductAPITest">
+        <test-method is-config="true" signature="startWireMockServer()[pri:0, instance:com.apiTestCases.ProductAPITest@f14a7d4]" started-at="2025-07-04T10:33:35 IST" name="startWireMockServer" finished-at="2025-07-04T10:33:35 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startWireMockServer -->
+        <test-method is-config="true" signature="setupProductStub()[pri:0, instance:com.apiTestCases.ProductAPITest@f14a7d4]" started-at="2025-07-04T10:33:35 IST" name="setupProductStub" finished-at="2025-07-04T10:33:35 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupProductStub -->
+        <test-method signature="testProductsMock()[pri:0, instance:com.apiTestCases.ProductAPITest@f14a7d4]" started-at="2025-07-04T10:33:35 IST" name="testProductsMock" finished-at="2025-07-04T10:33:35 IST" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductsMock -->
+        <test-method is-config="true" signature="stopWireMockServer()[pri:0, instance:com.apiTestCases.ProductAPITest@f14a7d4]" started-at="2025-07-04T10:33:35 IST" name="stopWireMockServer" finished-at="2025-07-04T10:33:35 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopWireMockServer -->
+      </class> <!-- com.apiTestCases.ProductAPITest -->
+      <class name="com.testCases.TC002_LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testCases.TC002_LoginTest@797b0699]" started-at="2025-07-04T10:32:54 IST" name="setup" finished-at="2025-07-04T10:32:56 IST" duration-ms="2246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account(java.util.HashMap)[pri:0, instance:com.testCases.TC002_LoginTest@797b0699]" started-at="2025-07-04T10:32:56 IST" name="verify_account" data-provider="getLoginData" finished-at="2025-07-04T10:32:58 IST" duration-ms="2080" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=12345, username=pavithraaa}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testCases.TC002_LoginTest@797b0699]" started-at="2025-07-04T10:32:58 IST" name="tearDown" finished-at="2025-07-04T10:32:58 IST" duration-ms="211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testCases.TC002_LoginTest@797b0699]" started-at="2025-07-04T10:32:58 IST" name="setup" finished-at="2025-07-04T10:33:01 IST" duration-ms="2302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account(java.util.HashMap)[pri:0, instance:com.testCases.TC002_LoginTest@797b0699]" started-at="2025-07-04T10:33:01 IST" name="verify_account" data-provider="getLoginData" finished-at="2025-07-04T10:33:03 IST" duration-ms="2126" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=12345, username=tgsbng}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testCases.TC002_LoginTest@797b0699]" started-at="2025-07-04T10:33:03 IST" name="tearDown" finished-at="2025-07-04T10:33:03 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.testCases.TC002_LoginTest -->
+      <class name="com.testCases.TC003_ContactTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testCases.TC003_ContactTest@5a37d3ed]" started-at="2025-07-04T10:33:03 IST" name="setup" finished-at="2025-07-04T10:33:05 IST" duration-ms="2225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_Contact()[pri:0, instance:com.testCases.TC003_ContactTest@5a37d3ed]" started-at="2025-07-04T10:33:05 IST" name="verify_Contact" finished-at="2025-07-04T10:33:20 IST" duration-ms="14377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Contact -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.testCases.TC003_ContactTest@5a37d3ed]" started-at="2025-07-04T10:33:20 IST" name="teardown" finished-at="2025-07-04T10:33:20 IST" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.testCases.TC003_ContactTest -->
+      <class name="com.apiTestCases.CartAPITest">
+        <test-method is-config="true" signature="startWireMockServer()[pri:0, instance:com.apiTestCases.CartAPITest@52e7a6b2]" started-at="2025-07-04T10:33:35 IST" name="startWireMockServer" finished-at="2025-07-04T10:33:35 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startWireMockServer -->
+        <test-method is-config="true" signature="setupCartStubs()[pri:0, instance:com.apiTestCases.CartAPITest@52e7a6b2]" started-at="2025-07-04T10:33:35 IST" name="setupCartStubs" finished-at="2025-07-04T10:33:35 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupCartStubs -->
+        <test-method signature="testAddToCartMock()[pri:0, instance:com.apiTestCases.CartAPITest@52e7a6b2]" started-at="2025-07-04T10:33:35 IST" name="testAddToCartMock" finished-at="2025-07-04T10:33:36 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddToCartMock -->
+        <test-method is-config="true" signature="setupCartStubs()[pri:0, instance:com.apiTestCases.CartAPITest@52e7a6b2]" started-at="2025-07-04T10:33:36 IST" name="setupCartStubs" finished-at="2025-07-04T10:33:36 IST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupCartStubs -->
+        <test-method signature="testDeleteCartMock()[pri:0, instance:com.apiTestCases.CartAPITest@52e7a6b2]" started-at="2025-07-04T10:33:36 IST" name="testDeleteCartMock" finished-at="2025-07-04T10:33:36 IST" duration-ms="39" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteCartMock -->
+        <test-method is-config="true" signature="setupCartStubs()[pri:0, instance:com.apiTestCases.CartAPITest@52e7a6b2]" started-at="2025-07-04T10:33:36 IST" name="setupCartStubs" finished-at="2025-07-04T10:33:36 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupCartStubs -->
+        <test-method signature="testViewCartMock()[pri:0, instance:com.apiTestCases.CartAPITest@52e7a6b2]" started-at="2025-07-04T10:33:36 IST" name="testViewCartMock" finished-at="2025-07-04T10:33:36 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewCartMock -->
+        <test-method is-config="true" signature="stopWireMockServer()[pri:0, instance:com.apiTestCases.CartAPITest@52e7a6b2]" started-at="2025-07-04T10:33:36 IST" name="stopWireMockServer" finished-at="2025-07-04T10:33:36 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopWireMockServer -->
+      </class> <!-- com.apiTestCases.CartAPITest -->
+      <class name="com.testCases.TC005_AddToCartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.testCases.TC005_AddToCartTest@26df6e3a]" started-at="2025-07-04T10:33:20 IST" name="setup" finished-at="2025-07-04T10:33:23 IST" duration-ms="2450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="add_to_cart()[pri:0, instance:com.testCases.TC005_AddToCartTest@26df6e3a]" started-at="2025-07-04T10:33:23 IST" name="add_to_cart" finished-at="2025-07-04T10:33:24 IST" duration-ms="1635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add_to_cart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.testCases.TC005_AddToCartTest@26df6e3a]" started-at="2025-07-04T10:33:24 IST" name="tearDown" finished-at="2025-07-04T10:33:25 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.testCases.TC005_AddToCartTest -->
+    </test> <!-- Tests -->
+  </suite> <!-- DemoBlaze -->
+</testng-results>
